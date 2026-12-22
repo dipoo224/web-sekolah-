@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--kedua);
+    scroll-behavior: smooth;
+    color: var(--ketiga);
+}
+:root{
+    --utama: rgb(0, 55, 174);
+    --kedua: rgb(227, 227, 227);
+    --ketiga: rgb(208, 208, 208);
+    --keempat: #FFB703;
+}
+
+header{
+    width: 100%;
+    display: flex;
+    min-height: 50px;
+    position: fixed;
+    background-color: var(--utama);
+    align-items: center;
+    justify-content: space-around;
+    
+    
+    a{
+        text-decoration: none;
+        color: var(--kedua);
+        margin: 10px
+    }
+
+    nav{
+        text-decoration: none;
+        color: var(--kedua);
+
+        
+    }
+}
+
+section{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding-top: 60px;
+    margin-bottom: 50px;
+    height: 100vh;
+    
+    h1{
+        color: var(--keempat);
+    }
+}
+
+.container{
+    width: 50%;
+    height: 90%;
+    justify-content: center;
+    align-items: center;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    place-items: center;
+    gap: 15px;
+
+    img{
+        max-width: 100%;
+        aspect-ratio: 4/3;
+        border-radius: 15px;
+        border: 2px solid var(--keempat);
+        box-shadow: 5px 5px 5px #43434381;
+    }
+    img:first-child{
+        grid-column: span 2;
+        grid-row: span 2;
+    }
+    img:hover{
+        scale: 1.05;
+    }
+
+}
+
+.home-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+    width: 50px;
+    height: 50px;
+    right: 15px;
+    box-shadow: 5px 5px 5px #43434381;
+    bottom: 15px;
+    padding: 5px;
+    color: var(--utama);
+    background-color: var(--ketiga);
+    position: fixed;
+    font-size: 23px;
+    border-radius: 10px;
+}
+footer {
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    text-align: center;
+    background-color: var(--utama);
+    color: var(--kedua);
+}
+
+footer p {
+    margin: 0;
+}
