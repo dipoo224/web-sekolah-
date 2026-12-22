@@ -1,0 +1,220 @@
+*{
+    margin:0;
+    box-sizing: border-box;
+    padding: 0;
+}
+
+html{
+    scroll-behavior: smooth;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--kedua)
+}
+:root{
+    --utama: rgb(0, 55, 174);
+    --kedua: rgb(227, 227, 227);
+    --ketiga: rgb(208, 208, 208);
+}
+
+.header {
+    display: flex;
+    width: 100%;
+    justify-content: space-around;
+    align-items: center;
+    height: 65px;
+    background-color: #ffffff00;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10000;
+    transition: background 0.5s ease;
+}
+.header.scrolled{
+    background-color: var(--utama);
+}
+.header.scrolled a{
+    color: var(--kedua);
+    font-weight: 600;
+}
+.header.scrolled a:hover{
+    border-bottom: 3px solid var(--kedua);
+}
+
+header a {
+    font-size: 30px;
+    color: var(--utama);
+    text-decoration: none;
+    margin: 10px;
+    font-weight: 600;
+}
+
+header nav a {
+    font-size: 18px;
+}
+
+header a:hover {
+    border-bottom: 3px solid var(--utama);
+}
+
+section {
+    display: flex;
+    width: 65%;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    margin-bottom: 50px;
+}
+
+#hero{
+    height: 50vh;
+    width: 100%;
+    margin: 0 0 50px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(
+            rgba(255, 255, 255, 0.241),
+            rgba(0, 0, 0, 0.548)
+        ), url(smk.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: var(--kedua);
+
+    h1{
+        margin: 25px;
+    }
+}
+
+
+#tentang{
+    height: fit-content;
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+    h1{
+        margin: 0 0 15px 0;
+        padding-left: 15px;
+        border-left: 5px solid var(--utama);
+    }
+
+    .container{
+        padding: 15px 15px 25px 15px;
+        border: 2px solid var(--utama);
+        border-radius: 15px;
+        background-color: var(--ketiga);
+        box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.548);
+
+    }
+}
+
+#kepsek{
+   flex-direction: column;
+    h1{
+        margin-bottom: 25px;
+        border-bottom: 5px solid var(--utama);
+    }
+   .container{
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+
+    img{
+        width: 40%;
+        border-radius: 15px;
+        box-shadow: 5px 5px 10px 5px #00000079;
+        height: auto;
+        aspect-ratio: 3/4;
+    }
+    p{
+        text-align: justify;
+    }
+   }
+}
+
+#vimi{
+    flex-direction: column;
+    align-items: start;
+    h1{
+        margin: 0 0 15px 0;
+        padding-left: 15px;
+        border-left: 5px solid var(--utama);
+    }
+
+    .container{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+
+        .visi{
+            h3{
+                margin-bottom: 10px;
+            }
+
+            padding: 15px;
+            border: 2px solid var(--utama);
+            background-color: var(--ketiga);
+            border-radius: 15px;
+            box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.548);
+        }
+        .misi{
+            h3{
+                margin-bottom: 10px;
+            }
+
+            padding: 15px;
+            border: 2px solid var(--utama);
+            background-color: var(--ketiga);
+            border-radius: 15px;
+            box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.548);
+
+            ul{
+                padding-left: 15px
+            }
+        }
+    }
+}
+
+#guru{
+    align-items: start;
+    flex-direction: column;
+    h1{
+        margin: 0 0 15px 0;
+        padding-left: 15px;
+        border-left: 5px solid var(--utama);
+    }
+
+    .container{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        
+
+        .card{
+            display: grid;
+            grid-template-row: 3fr 1fr;
+            gap: 10px;
+            padding: 10px;
+            border-radius: 15px;
+            place-items: center;
+            background-color: var(--ketiga);
+            box-shadow: 0 5px 5px 0 rgba(0, 0, 0, 0.563);
+            border: 2px solid var(--utama);
+            font-size: 21px;
+
+            img{
+                width: 100%;
+                border-radius: 5px;
+            }
+        }
+    }
+}
+
+footer {
+    background-color: var(--utama);
+    color: var(--kedua);
+}
+
+footer p {
+    margin: 0;
+}
